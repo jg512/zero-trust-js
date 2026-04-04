@@ -1,0 +1,18 @@
+{
+  "name": "zero-trust-js",
+  "version": "1.0.0",
+  "description": "Enterprise-grade zero trust controls for deterministic local arithmetic and array operations.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "lint": "node --check src/index.js src/client.js src/security.js src/errors.js",
+    "test": "node examples/absurd-usage.js"
+  },
+  "keywords": [
+    "zero-trust",
+    "security",
+    "satire",
+    "sdk"
+  ],
+  "license": "MIT"
+}
