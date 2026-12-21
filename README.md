@@ -1,5 +1,7 @@
 # zero-trust-js
 
+> ⚠️ **Satire / parody — not intended for production use.** This is a joke project that makes fun of over-engineering. Please do not install it in anything real.
+
 > **Because you can't trust 2 + 2.**
 
 `zero-trust-js` is an enterprise-grade JavaScript SDK that applies uncompromising Zero Trust controls to deterministic local operations.
